@@ -1,0 +1,2 @@
+* Difficulty
+  * [Normal](wiki/Normal)
