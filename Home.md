@@ -1,1 +1,1 @@
-Welcome to the R6 Speedrun Rules wiki. This is where the rules for all the categories are maintained.
+Welcome to the R6 Siege Speedrun Rules wiki. This is where the rules for all the categories are maintained. To view the rules you can either check when posting a run on the website or check the sidebar here for all rules.
