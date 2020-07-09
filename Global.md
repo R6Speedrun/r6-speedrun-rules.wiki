@@ -1,5 +1,5 @@
 These rules apply for *all* runs.
-* G1. Timer starts on the first frame of fade-in
+* G1. Timer starts on the last frame of black screen during the fade-in
 * G2. Timer ends/pauses on the last frame of the HUD being visible
 * G3. Timer must include milliseconds - not based on in-game timer
 * G4. Video must be "smooth": no frame drops of the video itself, the game should be running at 60 FPS at least
