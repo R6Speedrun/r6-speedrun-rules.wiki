@@ -1,5 +1,6 @@
-* [Global](https://github.com/R6Speedrun/R6SpeedrunRules/wiki/Global)
+* [Global](https://github.com/R6Speedrun/r6-speedrun-rules/wiki/Global)
 * Difficulty
-  * [Normal](https://github.com/R6Speedrun/R6SpeedrunRules/wiki/Normal)
-  * [Hard](https://github.com/R6Speedrun/R6SpeedrunRules/wiki/Hard)
-  * [Realistic](https://github.com/R6Speedrun/R6SpeedrunRules/wiki/Realistic)
+  * Terrorist Hunt
+    * [Normal](https://github.com/R6Speedrun/r6-speedrun-rules/wiki/Terrorist-Hunt---Normal)
+    * [Hard](https://github.com/R6Speedrun/r6-speedrun-rules/wiki/Terrorist-Hunt---Hard)
+    * [Realistic](https://github.com/R6Speedrun/r6-speedrun-rules/wiki/Terrorist-Hunt---Realistic)
