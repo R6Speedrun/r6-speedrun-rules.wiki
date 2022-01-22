@@ -6,5 +6,5 @@ These rules apply for *all* runs.
 * G5. Timer added in post should be clearly visible and reflect the time posted on the run
 * G6. No unfair aim assistance or vision assistance i.e. any information not provided by the game normally
 * G7. There should be no cuts
-* G8. Video stars at least 1 second before the timer should start and at least 1 second after the timer should end
+* G8. Video starts at least 1 second before the timer should start and ends at least 1 second after the timer should end
 * G9. Video must be recorded with "direct capture". This will most likely be an app or capture card on a console or a screen recorder on PC (e.g. OBS)
